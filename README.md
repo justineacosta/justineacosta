@@ -1,21 +1,5 @@
 <div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/🏗️_Architecture-Clean_%26_Modular-0D47A1?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🔐_Security-First_by_Default-1A237E?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🎨_UI_Design-Editorial_%26_Modern-3949AB?style=flat-square" />
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=justineacosta&style=flat-square&color=1A237E" alt="Profile Views"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2e7d32?style=flat-square" alt="Open to Collab."/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Stack-Full--Stack-0D47A1?style=flat-square" alt="Stack"/>
-</p>
-
 </div>
 
 <div>
