@@ -30,7 +30,7 @@
 
 <br/>
 
-## **⭐ Portfolio Highlights**
+<!-- ## **⭐ Portfolio Highlights**
 
 <details open>
 <summary><h3>🏛️ <a href="https://github.com/justineacosta/SanFernandoWeb">Barangay San Fernando — Official Government Website</a></h3></summary>
@@ -62,7 +62,7 @@
             <a href="https://github.com/justineacosta/SanFernandoWeb">
               <img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white"/>
             </a>
-          </div>
+          </div> -->
           <!--
           <div>
             <a href="https://sanfernandoweb.example.com">
@@ -90,10 +90,10 @@
           </div>
         </p>
     </td>
-  </tr>
+  <!-- </tr>
 </table>
 
-</details>
+</details> -->
 
 <!-- <details>
 <summary><h3>🛒 <a href="https://mcartly.vercel.app/">CartLy — Full-Stack eCommerce Platform</a></h3></summary>
