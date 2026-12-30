@@ -349,18 +349,6 @@
 
 ## **🔗 Connect & Collaborate**
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-justineacosta.vercel.app-1A237E?style=for-the-badge&logo=vercel&logoColor=white)](https://justineacosta.vercel.app)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-justineacosta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/justineacosta)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-justinesam023-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/justinesam023)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-justine.psalm23@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:justine.psalm23@gmail.com)
-
-</div>
-
 <!-- ---
 
 ## **💡 What I Bring to Your Team**
@@ -380,6 +368,18 @@
 ![gifgithub](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
 
 <br/>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-justineacosta.vercel.app-1A237E?style=for-the-badge&logo=vercel&logoColor=white)](https://justineacosta.vercel.app)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-justineacosta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/justineacosta)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-justinesam023-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/justinesam023)
+&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-justine.psalm23@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:justine.psalm23@gmail.com)
+
+</div>
 
 <div align="center">
   <sub>Built with precision · Designed with purpose · Secured by default</sub>
