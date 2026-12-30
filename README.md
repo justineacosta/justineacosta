@@ -30,18 +30,6 @@
 
 <br/>
 
----
-
-## **💎 Key Achievements**
-- ⚡ Built full-stack platforms with multi-role, permission-gated access control (5+ roles)
-- 🔐 Implemented layered security — JWT/OAuth auth, Redis-blacklisted refresh tokens, and Row-Level Security enforced at the database
-- 🏛️ Shipped a production civic/government platform with a full audit log and DB-backed rate limiting
-- 🚀 Delivered apps with 95+ Lighthouse performance scores
-- 📦 Designed production-ready architectures — Docker, Nginx, CI/CD-ready
-- 🔄 Integrated real-time & async workflows — Socket.io messaging, webhooks, caching, notification polling
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 <h3 align="center">🎨 Frontend</h3>
